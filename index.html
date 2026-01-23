@@ -8,7 +8,6 @@
   <title>Bilal Ahmed - Senior QA Engineer Portfolio</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
   <style>
-    /* ... [Your original CSS remains exactly the same] ... */
     * {
       margin: 0;
       padding: 0;
@@ -28,6 +27,7 @@
       padding: 0 1rem;
     }
     
+    /* Navigation */
     nav {
       position: fixed;
       top: 0;
@@ -71,7 +71,17 @@
     .nav-links a:hover {
       color: #60a5fa;
     }
-
+    
+    .mobile-menu {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    /* Hero Section */
     .hero {
       padding: 10rem 1rem 5rem;
       text-align: center;
@@ -103,6 +113,43 @@
       background-clip: text;
     }
     
+    .hero p {
+      font-size: 1.25rem;
+      color: #d1d5db;
+      margin-bottom: 2rem;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    
+    .social-btn {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: white;
+      transition: background 0.3s;
+    }
+    
+    .social-btn:hover {
+      background: #3b82f6;
+    }
+    
+    .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
     .btn {
       padding: 0.75rem 2rem;
       border-radius: 9999px;
@@ -116,7 +163,49 @@
       background: linear-gradient(to right, #3b82f6, #06b6d4);
       color: white;
     }
-
+    
+    .btn-primary:hover {
+      box-shadow: 0 10px 30px rgba(59, 130, 246, 0.5);
+      transform: translateY(-2px);
+    }
+    
+    .btn-secondary {
+      border: 2px solid #3b82f6;
+      color: white;
+    }
+    
+    .btn-secondary:hover {
+      background: rgba(59, 130, 246, 0.1);
+    }
+    
+    /* Section Styles */
+    section {
+      padding: 5rem 1rem;
+    }
+    
+    .bg-dark {
+      background: rgba(0, 0, 0, 0.2);
+    }
+    
+    h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .grid {
+      display: grid;
+      gap: 2rem;
+    }
+    
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    .grid-3 {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    
     .card {
       background: rgba(255, 255, 255, 0.05);
       backdrop-filter: blur(10px);
@@ -125,7 +214,190 @@
       padding: 2rem;
       transition: all 0.3s;
     }
-
+    
+    .card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: scale(1.05);
+    }
+    
+    .card h3 {
+      font-size: 1.5rem;
+      margin: 1rem 0;
+      color: white;
+    }
+    
+    .card p {
+      color: #d1d5db;
+    }
+    
+    /* Skills */
+    .skill-item {
+      margin-bottom: 1.5rem;
+    }
+    
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+    
+    .skill-name {
+      font-weight: 600;
+      color: white;
+    }
+    
+    .skill-percent {
+      color: #60a5fa;
+    }
+    
+    .skill-bar {
+      width: 100%;
+      height: 0.5rem;
+      background: #374151;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    
+    .skill-progress {
+      height: 100%;
+      background: linear-gradient(to right, #3b82f6, #06b6d4);
+      border-radius: 9999px;
+      transition: width 1s ease-in-out;
+    }
+    
+    /* Projects */
+    .project-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 1rem;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+    
+    .project-content {
+      padding: 1.5rem;
+    }
+    
+    .project-category {
+      color: #60a5fa;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    
+    .project-title {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 0.75rem;
+    }
+    
+    .project-desc {
+      color: #d1d5db;
+      margin-bottom: 1rem;
+    }
+    
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    
+    .tag {
+      background: rgba(59, 130, 246, 0.2);
+      color: #93c5fd;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+    }
+    
+    /* Tools */
+    .tools-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+    }
+    
+    .tool-badge {
+      background: rgba(59, 130, 246, 0.2);
+      color: #93c5fd;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    
+    .tool-badge:hover {
+      background: rgba(59, 130, 246, 0.3);
+    }
+    
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+    
+    .stat-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 1rem;
+      padding: 2rem;
+    }
+    
+    .stat-number {
+      font-size: 3rem;
+      font-weight: bold;
+      background: linear-gradient(to right, #60a5fa, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.5rem;
+    }
+    
+    .stat-label {
+      color: #d1d5db;
+    }
+    
+    /* Contact */
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .contact-icon {
+      background: rgba(59, 130, 246, 0.2);
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 1.5rem;
+    }
+    
+    .contact-details p:first-child {
+      color: #9ca3af;
+      font-size: 0.875rem;
+    }
+    
+    .contact-details p:last-child {
+      color: white;
+      font-weight: 600;
+    }
+    
     .contact-form {
       display: flex;
       flex-direction: column;
@@ -146,7 +418,16 @@
       color: white;
       font-family: inherit;
     }
-
+    
+    input::placeholder, textarea::placeholder {
+      color: #9ca3af;
+    }
+    
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+    }
+    
     button[type="submit"] {
       background: linear-gradient(to right, #3b82f6, #06b6d4);
       color: white;
@@ -157,10 +438,333 @@
       cursor: pointer;
       transition: all 0.3s;
     }
-    /* ... [Closing original CSS] ... */
+    
+    button[type="submit"]:hover {
+      box-shadow: 0 10px 30px rgba(59, 130, 246, 0.5);
+    }
+    
+    /* Footer */
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 2rem 1rem;
+      text-align: center;
+      color: #9ca3af;
+    }
+    
+    footer p {
+      margin: 0.5rem 0;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      
+      .mobile-menu {
+        display: block;
+      }
+      
+      .hero h1 {
+        font-size: 2rem;
+      }
+      
+      h2 {
+        font-size: 2rem;
+      }
+    }
   </style>
 </head>
 <body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-content">
+      <div class="logo">Bilal Ahmed</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="profile-pic">BA</div>
+      <p style="color: #9ca3af; font-size: 0.875rem; margin-top: -1rem;">Professional QA Engineer</p>
+      <h1>Hi, I'm <span class="gradient-text">Bilal Ahmed</span></h1>
+      <p style="font-size: 1.5rem; color: #d1d5db; margin-bottom: 1rem;">Senior QA Engineer | Quality Assurance Expert</p>
+      <p>7+ years of experience in software quality assurance across mobile, web, and enterprise platforms</p>
+      
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/bilal-ahmed-581b27154/" target="_blank" class="social-btn" title="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+        </a>
+        <a href="mailto:bilalgoraya205@gmail.com" class="social-btn" title="Email">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </div>
+      
+      <div class="cta-buttons">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-dark">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="grid grid-2">
+        <div>
+          <p style="color: #d1d5db; font-size: 1.125rem; line-height: 1.8; margin-bottom: 1.5rem;">
+            I'm a detail-oriented and results-driven Senior QA Engineer with over 7 years of experience in software quality assurance. I specialize in manual testing, API validation, analytics verification, and end-to-end defect management within Agile/Scrum environments.
+          </p>
+          <p style="color: #d1d5db; font-size: 1.125rem; line-height: 1.8; margin-bottom: 1.5rem;">
+            Currently working at DPL as a Senior SQA Engineer, I lead QA activities for mobile and web platforms including the TBS Mobile App and CMS Sindh Portal. Previously, I served as QA Lead at Ufone, managing critical projects like the Huawei CBS Billing System Upgrade and Nokia IL Provisioning System integration.
+          </p>
+          <p style="color: #d1d5db; font-size: 1.125rem; line-height: 1.8;">
+            I'm committed to maintaining QA excellence, improving processes, and ensuring flawless releases. I'm also continuously expanding my skills, having recently explored automation testing with Cypress, Mocha, and Chai.
+          </p>
+          <div style="margin-top: 2rem; display: flex; align-items: center; gap: 0.75rem; color: #d1d5db;">
+            <span style="color: #60a5fa;">📍</span>
+            <span>Islamabad, Pakistan</span>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Core Skills</h3>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Manual Testing</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">API Testing</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Mobile Testing (Android/iOS)</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Analytics Validation</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Automation Testing</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 60%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <h2>Services I Offer</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">✓</div>
+          <h3>Manual Testing</h3>
+          <p>Comprehensive functional, regression, and UI testing for web and mobile applications</p>
+        </div>
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">⚡</div>
+          <h3>API & Database Testing</h3>
+          <p>API validation using Postman, SOAP-UI, and database testing with SQL/PL-SQL</p>
+        </div>
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">📱</div>
+          <h3>Mobile App Testing</h3>
+          <p>End-to-end testing for Android and iOS applications with analytics tracking validation</p>
+        </div>
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">📋</div>
+          <h3>Test Management</h3>
+          <p>Test planning, execution, and reporting using Jira, AIO Test, Zephyr, and TFS</p>
+        </div>
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">🐛</div>
+          <h3>Defect Management</h3>
+          <p>Complete issue lifecycle tracking and resolution within Agile/Scrum environments</p>
+        </div>
+        <div class="card">
+          <div style="color: #60a5fa; font-size: 3rem;">📊</div>
+          <h3>Analytics Validation</h3>
+          <p>Verification of analytics events and in-app purchases using Mixpanel and RevenueCat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="bg-dark">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <div class="grid grid-3">
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">Mobile Testing</div>
+            <div class="project-title">TBS Mobile App QA</div>
+            <div class="project-desc">Led QA for Android and iOS versions, validating analytics events and subscription tracking using Mixpanel and RevenueCat.</div>
+            <div class="tags">
+              <span class="tag">Mobile</span>
+              <span class="tag">Analytics</span>
+              <span class="tag">API Testing</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">Web Testing</div>
+            <div class="project-title">CMS Sindh Portal</div>
+            <div class="project-desc">Comprehensive QA for complaint management system, verified role-based workflows and database integrity.</div>
+            <div class="tags">
+              <span class="tag">Web</span>
+              <span class="tag">Database</span>
+              <span class="tag">Performance</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">Enterprise Systems</div>
+            <div class="project-title">Huawei CBS Billing System</div>
+            <div class="project-desc">QA Lead for major billing system upgrade at Ufone, ensuring seamless migration and data consistency.</div>
+            <div class="tags">
+              <span class="tag">Integration</span>
+              <span class="tag">Regression</span>
+              <span class="tag">Enterprise</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">System Integration</div>
+            <div class="project-title">Nokia IL Provisioning System</div>
+            <div class="project-desc">Validated end-to-end provisioning workflows and system communication with billing and CRM components.</div>
+            <div class="tags">
+              <span class="tag">Integration</span>
+              <span class="tag">API</span>
+              <span class="tag">Enterprise</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">Mobile Testing</div>
+            <div class="project-title">Ufone Retailer App</div>
+            <div class="project-desc">Led QA for new Android retailer app launch, covering backend integrations and CRM connectivity.</div>
+            <div class="tags">
+              <span class="tag">Mobile</span>
+              <span class="tag">Integration</span>
+              <span class="tag">CRM</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-category">Mobile Testing</div>
+            <div class="project-title">BVS & Self-Care Apps</div>
+            <div class="project-desc">Conducted comprehensive testing for customer-facing mobile applications with focus on user experience.</div>
+            <div class="tags">
+              <span class="tag">Mobile</span>
+              <span class="tag">UI/UX</span>
+              <span class="tag">User Acceptance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section>
+    <div class="container">
+      <h2>Tools & Technologies</h2>
+      <div class="card">
+        <div class="tools-container">
+          <span class="tool-badge">Jira</span>
+          <span class="tool-badge">AIO Test</span>
+          <span class="tool-badge">Zephyr</span>
+          <span class="tool-badge">TFS</span>
+          <span class="tool-badge">Postman</span>
+          <span class="tool-badge">SOAP-UI</span>
+          <span class="tool-badge">Fiddler</span>
+          <span class="tool-badge">Mixpanel</span>
+          <span class="tool-badge">RevenueCat</span>
+          <span class="tool-badge">SQL/PL-SQL</span>
+          <span class="tool-badge">Cypress</span>
+          <span class="tool-badge">Mocha</span>
+          <span class="tool-badge">Chai</span>
+          <span class="tool-badge">PuTTY</span>
+          <span class="tool-badge">Tortoise SVN</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="bg-dark">
+    <div class="container">
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-number">7+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Tools Mastered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
   <section id="contact">
     <div class="container">
       <h2>Get In Touch</h2>
@@ -182,24 +786,9 @@
           </div>
         </div>
         
-        <form action="https://getform.io/f/3xgnv" method="POST" class="contact-form">
+        <div class="contact-form">
           <div class="form-row">
-            <input type="text" name="name" placeholder="Your Name" required>
-            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
           </div>
-          <input type="text" name="subject" placeholder="Subject / Project Type" required>
-          <textarea name="message" placeholder="Please describe your requirements..." rows="5" required></textarea>
-          
-          <input type="hidden" name="_gotcha" style="display:none !important">
-          
-          <button type="submit">Send Message</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 Bilal Ahmed. All rights reserved.</p>
-  </footer>
-</body>
-</html>
+          <input type="text" placeholder="
